@@ -23,7 +23,7 @@ diff_drive_controller:
     publish_rate: 50.0                # Odometry publishing rate, in Hz.
     odom_frame_id: odom               # Frame used as the odometry reference.
     base_frame_id: base_link          # Robot base frame.
-    enable_odom_tf: true              # Publish the odom-to-base transform.
+    enable_odom_tf: false              # Publish the odom-to-base transform.
     tf_frame_prefix_enable: true      # Enable the configured TF frame prefix.
     tf_frame_prefix: ""               # Prefix for TF frame names; empty means no prefix.
 
